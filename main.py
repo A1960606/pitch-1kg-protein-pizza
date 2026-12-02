@@ -1,14 +1,14 @@
 import os
 
 PITCH = (
-    "One kilo of pizza, a full 115g of protein, zero compromise. "
-    "A 400g high-protein dough — bread flour kneaded with Greek yogurt and whey — "
-    "blistered in your hottest home oven until the crust crackles. "
-    "Then 120g rich tomato sugo, 200g mozzarella, 150g garlic-herb chicken, "
-    "80g turkey pepperoni and 50g parmesan snow: exactly 1,000g, every gram counted. "
-    "Each quarter eats like a proper Friday-night pizza — crisp, saucy, stretchy — "
-    "yet lands nearly 30g of protein. Bake it tonight: one tray, 12 minutes, "
-    "shop-bought ingredients, no special kit, leftovers that reheat like a dream."
+    "One kilo of pizza, 115g of protein, and it eats like a cheat day. "
+    "Build it: 400g of dough — bread flour kneaded with Greek yogurt and whey, "
+    "for a crust that blisters and crackles — under 120g of rich tomato sugo, "
+    "200g of mozzarella pulled into strings, 150g of garlic-herb chicken, "
+    "80g of crisped turkey-pepperoni cups and 50g of parmesan snow. "
+    "That is exactly 1,000g, and nearly 30g of protein in every quarter. "
+    "One tray, 12 minutes in your hottest home oven, all shop-bought: "
+    "tonight's dinner, and tomorrow's legendary leftovers."
 )
 
 
